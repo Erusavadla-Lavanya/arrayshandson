@@ -1,0 +1,28 @@
+const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+console.log(numbers);
+const doubled = numbers.map(num => num * 2);
+console.log(doubled);
+const filtered = numbers.filter(num => num > 3);
+console.log(filtered);
+const even = numbers.filter(num => num % 2 == 0);
+console.log(even);
+const sum = numbers.reduce((acc, num) => acc + num, 0);
+console.log(sum);
+const avg = sum / numbers.length;
+console.log(avg);
+const array = [1, 2, 3];
+document.getElementById('result').textContent = array.join(", ");
+
+let a = [1, 3, 7, 9, 5,];
+let b = ['sofia', 4, 9, 4, 6, 9, 5, 7, 3, 1, 'maria'];
+document.getElementById('sumResult').textContent = a.concat(b);
+a.push('Ramya');
+console.log(a);
+a.pop(5);
+console.log(a);
+a.shift();
+console.log(a);
+let x = ["Erusavadla", "Lavanya"];
+console.log(x);
+x.unshift("sofia");
+console.log(x);
